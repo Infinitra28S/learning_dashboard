@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Learning Dashboard</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 Your Learning Dashboard</h1>
+            <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+        </div>
+        <p>Track your progress, set goals, and stay motivated.</p>
+    </header>
+
+    <main>
+        <!-- Pomodoro Timer Section -->
+        <section id="pomodoro">
+            <h2>⏱️ Pomodoro Timer</h2>
+            <div class="timer-display">
+                <span id="timer">25:00</span>
+            </div>
+            <div class="timer-controls">
+                <button id="start-btn">Start</button>
+                <button id="pause-btn">Pause</button>
+                <button id="reset-btn">Reset</button>
+            </div>
+            <p id="timer-status">Work Session - ⏳25 minutes</p>
+        </section>
+
+        <!-- Reminders Section -->
+        <section id="reminders">
+            <h2>🔔 Reminders</h2>
+            <div id="reminder-list"></div>
+            <div class="reminder-input">
+                <input type="text" id="reminder-text" placeholder="What do you want to be reminded about?">
+                <input type="time" id="reminder-time">
+                <button id="add-reminder">+ Add Reminder</button>
+            </div>
+        </section>
+
+        <!-- Goals Section -->
+        <section id="goals">
+            <h2>🎯 My Goals</h2>
+            <div class="goal-stats">
+                <p>Completed: <span id="completed-count">0</span> / <span id="total-count">3</span></p>
+            </div>
+            <ul id="goal-list">
+                <li class="goal-item">
+                    <input type="checkbox" class="goal-checkbox">
+                    <span class="goal-text">Learn HTML & CSS</span>
+                    <span class="tick-mark">✓</span>
+                    <button class="delete-btn">❌</button>
+                </li>
+                <li class="goal-item">
+                    <input type="checkbox" class="goal-checkbox">
+                    <span class="goal-text">Practice 5 LeetCode problems</span>
+                    <span class="tick-mark">✓</span>
+                    <button class="delete-btn">❌</button>
+                </li>
+                <li class="goal-item">
+                    <input type="checkbox" class="goal-checkbox">
+                    <span class="goal-text">Read 1 tech article daily</span>
+                    <span class="tick-mark">✓</span>
+                    <button class="delete-btn">❌</button>
+                </li>
+            </ul>
+            <button id="add-goal">+ Add New Goal</button>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="progress">
+            <h2>📈 Progress Tracker</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+            </div>
+            <p id="progress-text">0% Complete</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 — Built while learning</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
